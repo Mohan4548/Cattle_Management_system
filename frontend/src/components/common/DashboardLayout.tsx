@@ -37,7 +37,7 @@ export const DashboardLayout: React.FC<{ children: React.ReactNode }> = ({ child
       </div>
 
       {/* ── Desktop Sidebar ── */}
-      <div className="hidden md:flex md:shrink-0 relative z-40">
+      <div className="hidden md:flex md:shrink-0 sticky top-0 h-screen z-40">
         <Sidebar />
       </div>
 
